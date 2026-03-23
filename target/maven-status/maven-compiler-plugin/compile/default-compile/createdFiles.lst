@@ -1,0 +1,7 @@
+com\mycompany\inventario\InventarioApp.class
+com\mycompany\inventario\ProductoAlimenticio.class
+com\mycompany\inventario\Inventario.class
+com\mycompany\inventario\Inventariable.class
+com\mycompany\inventario\ProductoElectronico.class
+com\mycompany\inventario\ProductoRopa.class
+com\mycompany\inventario\Producto.class
